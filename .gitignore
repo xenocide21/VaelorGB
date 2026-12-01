@@ -1,0 +1,7 @@
+build/
+src/assets.c
+src/assets_b2.c
+src/assets.h
+bot/run_*.log
+__pycache__/
+*.sav
